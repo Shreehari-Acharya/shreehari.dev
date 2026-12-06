@@ -1,11 +1,63 @@
 {
   "projects": [
     {
+      "name": "Denvora",
+      "description": "I built the backend for a multi-clinic dental SaaS that handles appointments, subscriptions, and WhatsApp reminders. Retried Razorpay events can’t apply the same payment twice.",
+      "liveLink": "https://denvora.wrenlyte.tech",
+      "githubLink": null,
+      "stack": [
+        "TypeScript",
+        "Hono",
+        "Cloudflare Workers",
+        "PostgreSQL"
+      ],
+      "badge": "Dental practice management"
+    },
+    {
+      "name": "Watchdog",
+      "description": "I helped build an AI pipeline that groups repeat security alerts and uses local models to explain which ones need attention and why.",
+      "liveLink": null,
+      "githubLink": "https://github.com/Shreehari-Acharya/watchdog",
+      "stack": [
+        "Ollama",
+        "Next.js",
+        "AWS S3"
+      ],
+      "badge": "DSU Hackathon runner-up"
+    },
+    {
       "name": "Sarvam AI Go SDK",
-      "description": "An idiomatic Go client for the Sarvam AI API. Features Chat, Speech-to-Text, Text-to-Speech with streaming, Translation, Transliteration, Language Identification, Document Intelligence, and Batch Processing with automatic retries and exponential backoff.",
-      "liveLink": "https://pkg.go.dev/github.com/Shreehari-Acharya/sarvamai-go",
+      "description": "A typed Go client for Sarvam’s speech and language APIs, with streaming audio and automatic retries.",
+      "liveLink": "https://sarvamai-go-docs.shreehari.dev/docs/getting-started",
       "githubLink": "https://github.com/Shreehari-Acharya/sarvamai-go",
-      "stack": ["Go", "Sarvam AI API"]
+      "stack": [
+        "Go",
+        "Sarvam AI API"
+      ],
+      "badge": "Open source",
+      "liveLabel": "Docs"
+    },
+    {
+      "name": "Munshi",
+      "description": "A voice-first inventory and sales assistant for small retailers. Shopkeepers can ask about stock or sales in their own language and hear the answer back.",
+      "liveLink": null,
+      "githubLink": "https://github.com/Shreehari-Acharya/munshi",
+      "stack": [
+        "Expo",
+        "Sarvam STT/TTS"
+      ]
+    },
+    {
+      "name": "code-collab",
+      "description": "A browser-based coding workspace with Docker-backed environments, a live terminal, and a preview for the app you’re building.",
+      "liveLink": null,
+      "githubLink": "https://github.com/Shreehari-Acharya/code-collab",
+      "stack": [
+        "TypeScript",
+        "React",
+        "Docker",
+        "PostgreSQL"
+      ]
     },
     {
       "name": "Vayuu",
@@ -34,25 +86,6 @@
         "YouTube Data API",
         "AI Integration",
         "Docker"
-      ]
-    },
-    {
-      "name": "code-collab",
-      "description": "A github codespace alternative, code and test in a cloud based IDE free from distractions.",
-      "liveLink": null,
-      "githubLink": "https://github.com/Shreehari-Acharya/code-collab",
-      "stack": [
-        "Express.js",
-        "TypeScript",
-        "React.js",
-        "monaco-editor",
-        "xterm.js",
-        "Tailwind CSS",
-        "Prisma",
-        "Docker",
-        "PostgreSQL",
-        "Node.js",
-        "AWS (S3)"
       ]
     },
     {

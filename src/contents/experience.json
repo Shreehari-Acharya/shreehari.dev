@@ -3,6 +3,7 @@
     "company": "Increff",
     "role": "SDE Intern",
     "startDate": "Jun 2026",
-    "endDate": "Present"
+    "endDate": "Present",
+    "description": "I work on marketplace integrations in Java and Spring Boot, keeping catalogue, inventory, and order sync reliable across retries."
   }
 ]

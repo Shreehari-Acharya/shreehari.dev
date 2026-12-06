@@ -5,6 +5,7 @@ interface ExperienceItem {
   role: string;
   startDate: string;
   endDate: string;
+  description?: string;
 }
 
 const items: ExperienceItem[] = experience;
@@ -23,7 +24,7 @@ export function ExperienceList() {
       </h2>
 
       <div className="mt-4">
-        {items.map(({ company, role, startDate, endDate }) => (
+        {items.map(({ company, role, startDate, endDate, description }) => (
           <article
             key={`${company}-${role}-${startDate}`}
             className="relative py-2 pl-8"
@@ -43,6 +44,11 @@ export function ExperienceList() {
                   {company}
                 </h3>
                 <p className="text-sm text-muted-foreground">{role}</p>
+                {description && (
+                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                    {description}
+                  </p>
+                )}
               </div>
 
               <p className="shrink-0 text-xs text-muted-foreground">

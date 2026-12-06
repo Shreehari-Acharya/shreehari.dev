@@ -27,7 +27,7 @@ const links: Link[] = [
     Icon: FaLinkedin,
   },
   {
-    label: "Mail",
+    label: "Email",
     href: social.mail,
     Icon: FaEnvelope,
   },
@@ -35,17 +35,18 @@ const links: Link[] = [
 
 export function SocialLinks() {
   return (
-    <nav className="mt-4 flex items-center gap-4" aria-label="Social links">
+    <nav className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1" aria-label="Social links">
       {links.map(({ label, href, Icon }) => (
         <a
           key={label}
-          className="text-muted-foreground transition-colors hover:text-foreground"
+          className="inline-flex min-h-11 min-w-11 items-center gap-1.5 rounded-sm text-xs text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2"
           href={href}
           aria-label={label}
           target={href.startsWith("mailto:") ? undefined : "_blank"}
           rel={href.startsWith("mailto:") ? undefined : "noreferrer"}
         >
           <Icon className="size-4" aria-hidden={true} />
+          <span>{label}</span>
         </a>
       ))}
     </nav>
